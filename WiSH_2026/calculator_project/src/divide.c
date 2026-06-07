@@ -5,5 +5,11 @@
  *       Print an error and return 0.0f if b is 0. */
 float divide(float a, float b)
 {
-    return 0.0f;
+    if (b == 0)
+    {
+        printf("Error: Division by zero!\n");
+        return 0.0f;
+    }
+
+    return a / b;
 }
